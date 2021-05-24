@@ -6,7 +6,7 @@ This wiki is home to additional documentation intended to complement the [README
 
 You must have a working installation of Clojure, Leiningen, and Robocode for
 `robocode-clojure` to properly work. The following steps walk through how to
-install these prerequisites on macOS:
+install these prerequisites from the command line on macOS.
 
 0. [Install Homebrew](https://brew.sh/)
   ```
@@ -22,15 +22,10 @@ install these prerequisites on macOS:
   brew install leiningen
   ```
 3. [Install Robocode](https://robocode.sourceforge.io/)
-  * Download the latest version from
+  * Download the latest version of Robocode from
     [SourceForge](https://sourceforge.net/projects/robocode/files/robocode/)
-  * Open a terminal
-  * Change the directory to your Downloads folder
+  * **Note:** Replace `robocode-a.b.c.d-setup.jar` with the filename of the Robocode installer
     ```
-    cd ~/Downloads
-    ```
-  * Type and enter (**replacing** `robocode-a.b.c.d-setup.jar` with the filename of the Robocode installer)
-    ```
-    java -jar robocode-a.b.c.d-setup.jar
+    java -jar ~/Downloads/robocode-a.b.c.d-setup.jar
     ```
 
